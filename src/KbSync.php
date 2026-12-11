@@ -215,6 +215,10 @@ class KbSync
                 continue;
             }
             $b = self::build($d);
+            // artigo de documento [Demo] também é demo (não entra nos pacotes), mesmo quando o conteúdo não mudou
+            if ($existing && (int) $d['is_demo'] !== (int) ($existing['is_demo'] ?? 0)) {
+                ($A . 'Db')::update('articles', (int) $existing['id'], ['is_demo' => (int) $d['is_demo']]);
+            }
             if ($existing && $existing['status'] === 'published' && ($fps[$d['id']] ?? '') === $b['fp']) {
                 $r['iguais']++;
                 continue;
