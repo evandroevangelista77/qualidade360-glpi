@@ -1,0 +1,11 @@
+{
+  "frontend/main.tsx": {
+    "file": "assets/main-C0oKL9da.js",
+    "name": "main",
+    "src": "frontend/main.tsx",
+    "isEntry": true,
+    "css": [
+      "assets/main-DAw-eejb.css"
+    ]
+  }
+}

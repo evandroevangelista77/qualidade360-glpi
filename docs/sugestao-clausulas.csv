@@ -1,0 +1,222 @@
+﻿id;codigo;titulo;tipo;area;clausulas_sugeridas
+77;2.000;Política de Aprovação Interna;politica;Corporativo;
+89;2.001;Política de Despesas;politica;Financeiro;
+123;2.002;Procedimento de Cadastro e Renovação de Clientes;procedimento;Diretoria;
+67;2.003;Política de Viagem e Hospedagem;politica;Corporativo;
+122;2.005;Procedimento de Controle de Estacionamento;procedimento;Diretoria;
+106;2.006;Procedimento de Análise de Riscos de Corrupção, Suborno e Ações de Mitigação;procedimento;Diretoria;6.1
+107;2.007;Procedimentos e Regras para Investigação de Denúncias Recebidas e Tomada de Ações Cabíveis;procedimento;Diretoria;
+72;2.008;Política de Compliance;politica;Corporativo;
+86;2.009;Política de Gestão de Serviços;politica;Sistemas Internos;5.2
+174;2.010;Procedimento de Análise Crítica do Sistema de Gestão de Serviços;procedimento;Diretoria;"4.4;9.3"
+90;2.011;Política de Gerenciamento de Riscos;politica;Corporativo;6.1
+93;2.012;Política de Especificidades com Orgãos Públicos;politica;Corporativo;
+85;2.013;Política de Relação com Concorrentes e Prevenção de Práticas Anticoncorrenciais;politica;Corporativo;
+102;2.014;Procedimento de Orientações para Interações com Agentes Públicos;procedimento;Diretoria;
+212;2.050;Procedimento de Controle de Documentos e Registros do SG;procedimento;Qualidade e Processos;7.5
+169;2.051;Procedimento de Auditoria Interna;procedimento;Qualidade e Processos;9.2
+213;2.052;Procedimento de Monitoramento, Medição, Análise e Avaliação;procedimento;Qualidade e Processos;9.1
+242;2.053;Procedimento de Melhoria Continua do SGS;procedimento;Qualidade e Processos;10.2
+215;2.054;Procedimento de Pesquisa de Satisfação de Clientes;procedimento;Qualidade e Processos;
+243;2.055;Procedimento de Tratamento de Não Conformidades e Ação Corretiva;procedimento;Qualidade e Processos;10.1
+170;2.056;Procedimento de Tratamento de Reclamação de Clientes;procedimento;Qualidade e Processos;
+244;2.057;Metodologia do Sistema de Gestão Corporativa;procedimento;Qualidade e Processos;4.4
+124;2.100;Procedimento de Precificação;procedimento;Pré Vendas e Produtos;
+151;2.101;Procedimento de Prospecção e Vendas;procedimento;Comercial;
+150;2.102;Procedimento de Edital e Leilão;procedimento;Comercial;
+105;2.104;Procedimento de Novas Oportunidades de Negócios Por Funcionários;procedimento;Comercial;
+166;2.105;Procedimento de Alianças Estratégicas;procedimento;Pré Vendas e Produtos;
+217;2.106;Procedimento de Frentes Comerciais;procedimento;Comercial;
+153;2.108;Procedimento de Prova de Conceito;procedimento;Comercial;
+241;2.202;Procedimento de Criação de Newsletter;procedimento;Marketing;
+219;2.206;Procedimento de Gestão de Eventos;procedimento;Marketing;
+181;2.210;Procedimento de Seleção, Validação e Publicação de Cases de Sucesso;procedimento;Marketing;
+220;2.211;Procedimento de Validação e Aprovação de Comunicação Institucional;procedimento;Marketing;7.4
+222;2.212;Procedimento de Comunicação Externa;procedimento;Marketing;7.4
+221;2.213;Procedimento de Assessoria de Imprensa;procedimento;Marketing;
+223;2.214;Procedimento de Comunicação de Crises;procedimento;Marketing;7.4
+224;2.215;Procedimento de Comunicação Interna;procedimento;Marketing;7.4
+226;2.216;Procedimento de LinkedIn Executivo;procedimento;Marketing;
+227;2.217;Procedimento de  Estratégia e Planejamento de Conteúdo;procedimento;Marketing;
+225;2.218;Procedimento de  Mensuração e Otimização de Conteúdo;procedimento;Marketing;
+229;2.219;Procedimento de  Produção e Publicação de Conteúdo;procedimento;Marketing;
+228;2.220;Procedimento de Governança e Evolução do CRM;procedimento;Marketing;
+234;2.221;Procedimento de Gestão da Qualidade dos Dados Comerciais;procedimento;Marketing;
+233;2.222;Procedimento de Governança da Entrada, Tratamento e Rastreabilidade de Leads no CRM;procedimento;Marketing;
+232;2.223;Procedimento de Gestão de Indicadores e Inteligência Comercial;procedimento;Marketing;9.1
+230;2.224;Procedimento de Gestão das Integrações e Arquitetura de Dados Comerciais;procedimento;Marketing;
+231;2.225;Procedimento de Capacitação e Aderência ao CRM;procedimento;Marketing;7.2
+238;2.226;Procedimento de Desenvolvimento de GO-TO-Market;procedimento;Marketing;
+236;2.227;Procedimento de Mídia Paga e Geração de Demanda;procedimento;Marketing;8.4
+237;2.228;Procedimento de Gestão de Leads para Marketing e Vendas;procedimento;Marketing;
+235;2.229;Procedimento de Operação e Gestão das Demandas de Marketing;procedimento;Marketing;
+239;2.230;Procedimento de Comunicação de Eventos;procedimento;Marketing;7.4
+240;2.231;Diretrizes Operacionais para Gestão de Eventos;procedimento;Marketing;
+180;2.250;Procedimento de Emissão de Documentação Técnica;procedimento;Engenharia;
+114;2.252;Procedimento de Monitoramento de Rede;procedimento;Operações;9.1
+208;2.259;Procedimento Pesquisa de Satisfação dos Serviços Prestados;procedimento;Operações;
+152;2.261;Procedimento de Aviso de Fechamento de Negócios e Orçamento;procedimento;OTC;8.4
+101;2.262;Procedimento de OTC Equipamentos, Software e Serviços;procedimento;OTC;
+250;2.263;Procedimento de Gestão de Atestados Técnicos;procedimento;Projetos;
+162;2.267;Procedimento de Aplicação do Controle Físico Financeiro;procedimento;Projetos;
+182;2.268;Procedimento Checklist de Fim de Turno;procedimento;SOC;
+183;2.269;Procedimento de Gestão de Fabricantes;procedimento;SOC;
+184;2.270;Procedimento Catálogo de Serviços;procedimento;SOC;8.2
+185;2.271;Procedimento Escalonamento técnico;procedimento;SOC;
+190;2.272;Procedimento Fluxo Operacional;procedimento;SOC;
+186;2.273;Procedimento Gestão de Crises;procedimento;SOC;
+188;2.275;Procedimento Gestão de SLA;procedimento;SOC;8.3
+191;2.277;Procedimento Gestão dos Indicadores MTTD,MTTA,MTTT e MTTR;procedimento;SOC;9.1
+192;2.278;Procedimento Correlação e Enriquecimento de Eventos;procedimento;SOC;
+193;2.279;Procedimento Gestão de Casos Confirmados;procedimento;SOC;
+195;2.280;Procedimento Gestão de Indicadores de Comprometimento;procedimento;SOC;9.1
+194;2.281;Procedimento Monitoramento de Integridade dos Sensores;procedimento;SOC;9.1
+198;2.282;Procedimento Playbook - Malwares;procedimento;SOC;
+197;2.283;Procedimento Auditoria de Alertas Fechados;procedimento;SOC;9.2
+196;2.284;Procedimento Auditoria dos Playbooks;procedimento;SOC;9.2
+200;2.285;Procedimento Qualidade dos Atendimentos;procedimento;SOC;8.6
+199;2.286;Procedimento Ánalise Forense Inicial;procedimento;SOC;
+201;2.287;Procedimento Coleta de Evidencias;procedimento;SOC;
+202;2.288;Procedimento Contenção de Incidentes;procedimento;SOC;8.6
+203;2.289;Procedimento Desmobilização da War Room;procedimento;SOC;
+204;2.290;Procedimento Gestão de Incidentes de Segurança;procedimento;SOC;8.6
+206;2.291;Procedimento Liçoes Aprendidas - Pós Incidentes;procedimento;SOC;8.6
+205;2.292;Procedimento Checklist de Início de Turno;procedimento;SOC;
+207;2.293;Procedimento Passagem de Plantão 12x36;procedimento;SOC;
+96;2.300;Procedimento de Recrutamento e Seleção;procedimento;Recursos Humanos;
+156;2.301;Procedimento de Integração;procedimento;Recursos Humanos;
+157;2.302;Procedimento de Admissão;procedimento;Recursos Humanos;
+218;2.303;Procedimento de Benefícios;procedimento;Recursos Humanos;
+97;2.304;Procedimento de Férias;procedimento;Recursos Humanos;
+98;2.305;Procedimento de Folha de Pagamento;procedimento;Recursos Humanos;
+155;2.306;Procedimento de Afastamentos;procedimento;Recursos Humanos;
+249;2.307;Procedimento de Gestão de Pagamentos de Fornecedores de RH;procedimento;Recursos Humanos;8.3
+99;2.309;Procedimento de Movimentação de Pessoal ou Prestador de Serviços;procedimento;Recursos Humanos;
+164;2.310;Procedimento de Período de Experiência;procedimento;Recursos Humanos;
+165;2.311;Procedimento de Demissão e Pedido de Demissão;procedimento;Recursos Humanos;
+94;2.312;Procedimento de Obrigações Anuais;procedimento;Recursos Humanos;
+121;2.313;Procedimento de Processos Trabalhistas;procedimento;Recursos Humanos;
+154;2.314;Procedimento de Ponto Eletrônico;procedimento;Recursos Humanos;
+247;2.316;Procedimento de Treinamento;procedimento;Recursos Humanos;7.2
+100;2.317;Procedimento de Competência, Conscientização e Treinamento;procedimento;Recursos Humanos;"7.2;7.3"
+149;2.400;Procedimento de Compras de Materiais e Serviços;procedimento;Compras;
+167;2.401;Procedimento de Cadastro, Homologação e Atualização de Fornecedores;procedimento;Compras;8.3
+130;2.402;Procedimento de Avaliação e Reavaliação de Fornecedores;procedimento;Compras;8.3
+129;2.403;Procedimento de Serviços de Transporte Próprio;procedimento;Compras;
+134;2.404;Procedimento de Importação;procedimento;Importação;
+168;2.405;Procedimento do Uber Corporativo;procedimento;Compras;
+125;2.406;Procedimento de Gerenciamento de Fornecedores;procedimento;Compras;8.3
+126;2.450;Procedimento de Controle de Acesso, Criação de Login e Senha;procedimento;Sistemas Internos;8.7
+127;2.451;Procedimento de Gestão de Ativos;procedimento;Sistemas Internos;8.2
+141;2.452;Procedimento de Execução de Backup;procedimento;Sistemas Internos;8.7
+145;2.453;Procedimento de Suporte;procedimento;Sistemas Internos;
+128;2.454;Procedimento de Teste de Restore;procedimento;Sistemas Internos;
+104;2.455;Procedimento de Gerenciamento de Portfólio de Serviços e SLAs;procedimento;Sistemas Internos;
+214;2.457;Procedimento de Gerenciamento de Incidentes de SI e Privacidade;procedimento;Sistemas Internos;8.6
+158;2.458;Procedimento de Recuperação de Servidores e Serviços;procedimento;Sistemas Internos;
+84;2.460;Política de Gerenciamento de Mudanças Liberação e Implantação;politica;Sistemas Internos;8.5
+68;2.463;Política de Fornecimento de Licenças Office 365 e Controle de Usuários;politica;Sistemas Internos;
+109;2.464;Procedimento de Gerenciamento de Continuidade e Disponibilidade;procedimento;Sistemas Internos;8.7
+108;2.465;Procedimento de Desenho e Transição de Serviço;procedimento;Sistemas Internos;
+110;2.466;Procedimento de Gerenciamento de Acordo de Nível de Serviços;procedimento;Sistemas Internos;8.3
+146;2.467;Procedimento de Gerenciamento de Catálogo de Serviços;procedimento;Sistemas Internos;8.2
+87;2.468;Politica de Gestão e Configuração e Ativos;politica;Sistemas Internos;8.2
+142;2.469;Procedimento de Gerenciamento de Relacionamento com o Cliente;procedimento;Sistemas Internos;8.3
+91;2.470;Política de Segurança da Informação;politica;Sistemas Internos;"5.2;8.7"
+111;2.471;Procedimento de Gerenciamento de Segurança da Informação;procedimento;Sistemas Internos;8.7
+112;2.472;Procedimento de Gerenciamento de Demanda e Capacidade;procedimento;Sistemas Internos;8.4
+147;2.473;Procedimento de Orçamento e Contabilização de Serviços;procedimento;Sistemas Internos;8.4
+143;2.474;Procedimento de Gerenciamento de Problemas;procedimento;Sistemas Internos;8.6
+144;2.475;Procedimento de Gerenciamento de Requisição de Serviços;procedimento;Sistemas Internos;8.6
+113;2.476;Procedimento de Gerenciamento de Relatórios de Serviços;procedimento;Sistemas Internos;
+76;2.477;Politica de Controle de Acesso;politica;Sistemas Internos;8.7
+78;2.478;Política de Descarte e Destruição;politica;Sistemas Internos;
+79;2.479;Política de Backup e Restore de Dados;politica;Sistemas Internos;8.7
+73;2.480;Política de Mesas e Telas Limpas;politica;Sistemas Internos;
+163;2.481;Procedimento para Trabalho em Áreas Seguras;procedimento;Sistemas Internos;
+69;2.482;Politica de Senhas;politica;Sistemas Internos;8.7
+74;2.483;Política de Transferência de Informações;politica;Sistemas Internos;
+75;2.484;Politica para o Uso de Controles Criptograficos;politica;Sistemas Internos;
+88;2.485;Politica de Uso de Dispositivos Móveis;politica;Sistemas Internos;
+216;2.486;Procedimento  de Monitoramento e Medição;procedimento;Sistemas Internos;9.1
+80;2.487;Política de Classificação da Informação;politica;Sistemas Internos;8.7
+131;2.500;Procedimento de Contas à Receber;procedimento;Faturamento;
+132;2.501;Procedimento de Faturamento de Produtos e Serviços;procedimento;Faturamento;
+133;2.502;Procedimento de Backlog de Faturamento;procedimento;Faturamento;
+103;2.503;Procedimento de Gestão de Contratos;procedimento;Gestão de Contratos;
+161;2.600;Procedimento de Aprovação de Pagamentos de Benefícios;procedimento;Controladoria;
+209;2.601;Procedimento de Liberação de Verbas;procedimento;Controladoria;8.5
+210;2.602;Procedimento de Demonstrativo de Resultado do Exercício;procedimento;Controladoria;
+160;2.603;Procedimento de Solicitação de Aprovação de Recursos;procedimento;Controladoria;7.1
+248;2.604;Procedimento de Previsão do Fluxo de Caixa;procedimento;Controladoria;
+116;2.700;Procedimento de Fluxo de Caixa;procedimento;Financeiro;
+115;2.701;Procedimento de Pagamento de Folha de Pagamento Re00;procedimento;Financeiro;
+117;2.702;Procedimento de Pagamento de Nota Fiscal Mercantil;procedimento;Financeiro;
+118;2.703;Procedimento de Pagamento de Nota Fiscal Parceiro;procedimento;Financeiro;
+246;2.704;Procedimento de Reembolso de Despesas de Viagem;procedimento;Financeiro;
+119;2.705;Procedimento de Solicitação de Adiantamento de Viagem;procedimento;Financeiro;
+159;2.706;Procedimento de Utilização do Cartão Corporativo;procedimento;Financeiro;
+120;2.707;Procedimento de Consulta a Serasa;procedimento;Financeiro;
+245;2.708;Procedimento de Solicitação de Adiantamento e Reembolso no Sistema Medição;procedimento;Financeiro;9.1
+137;2.800;Procedimento de Prospecção de Parceiros;procedimento;Parcerias;
+148;2.801;Procedimento de Homologação e Atualização da Homologação de Parceiros;procedimento;Parcerias;
+138;2.803;Procedimento de Medição e Pagamentos de Parceiros;procedimento;Parcerias;9.1
+135;2.850;Procedimento de Recebimento, Armazenamento e Expedição;procedimento;Logística;
+136;2.851;Procedimento de Configuração de Equipamentos;procedimento;Logística;
+139;2.852;Procedimento de Logística Reversa;procedimento;Logística;
+140;2.853;Procedimento de Processo Logístico de Cliente Não Contribuinte;procedimento;Logística;
+60;3.250;Instrução de Trabalho Para Solicitação e Aprovação de Horas Extras Para Projetos e Contratos;instrucao;Projetos;
+57;3.300;Instrução de Trabalho de Responsabilidade Solidária;instrucao;Recursos Humanos;
+58;3.400;Instrução de Trabalho de Criação e Bloqueio de Acessos;instrucao;Sistemas Internos;8.7
+59;3.401;Instrução de Trabalho para Login e Logout do Sistema RM;instrucao;Sistemas Internos;
+41;4.053;Relatório de Não Conformidade;formulario;Qualidade;10.1
+35;4.054;Controle de Não Conformidades e Melhorias;formulario;Qualidade;"10.1;10.2"
+31;4.102;Formulário de Novas Oportunidades de Negóciogeradas via Operação;formulario;Comercial;
+52;4.301;Requisição de Pessoal;formulario;Recursos Humanos;
+51;4.302;Formulário de Movimentação de Pessoal;formulario;Recursos Humanos;
+53;4.303;Requisição de Prestador de Serviços;formulario;Recursos Humanos;
+54;4.304;Formulário de Movimentação de Prestador de Serviços;formulario;Recursos Humanos;
+30;4.305;Levantamento de Necessidade de Treinamento;formulario;Recursos Humanos;7.2
+37;4.306;Lista de Presença;formulario;Recursos Humanos;
+39;4.307;Termo de Responsabilidade e Autorização de Desconto Empregado;formulario;Recursos Humanos;
+38;4.308;Termo de Responsabilidade e Autorização de Desconto Prestador de Serviços;formulario;Recursos Humanos;
+32;4.401;Cadastro de Fornecedor;formulario;Compras;8.3
+33;4.402;Formulário de Solicitação de Transportes;formulario;Compras;
+42;4.403;Requisição de Passagem e Hotel;formulario;Compras;
+49;4.404;Romaneio;formulario;Compras;
+48;4.405;Solicitação de Locação de Veículos;formulario;Compras;
+40;4.406;Compliance Due Diligence Fornecedor;formulario;Compras;8.3
+47;4.451;Solicitação de Serviços SI;formulario;Sistemas Internos;
+50;4.452;Checklist de Entrega de Equipamento;formulario;Sistemas Internos;
+44;4.453;Termo de Responsabilidade - CLT;formulario;Sistemas Internos;
+45;4.454;Termo de Responsabilidade - Autônomo;formulario;Sistemas Internos;
+34;4.455;Controle de Requisição de Mudanças;formulario;Sistemas Internos;8.5
+43;4.456;Termo de Responsabilidade - CLT - Substituição de Equipamento;formulario;Sistemas Internos;
+46;4.457;Termo de Responsabilidade - Autônomo - Substituição de Equipamento;formulario;Sistemas Internos;
+36;4.917;Requisição de Mudanças;formulario;Sistemas Internos;8.5
+56;4.918;Formulário Solicitação de RM - Evento;formulario;OTC;
+55;FOR-001;Op Marketing;formulario;Recursos Humanos;
+61;INS-001;Manual  de Lançamento de Horas Extras;instrucao;Projetos;
+62;POL-001;Regulamento Interno - Prestadores de Serviços;politica;Recursos Humanos;8.3
+63;POL-002;Regulamento Interno - Colaboradores;politica;Recursos Humanos;
+64;POL-003;Manual do colaborador LGPD;politica;Recursos Humanos;
+65;POL-004;Politica Anticorrupção e Antissuborno;politica;Corporativo;
+66;POL-005;Informações Documentadas;politica;Qualidade;7.5
+70;POL-006;Política de Retenção e Descarte de Dados;politica;Corporativo;
+71;POL-007;Política de Privacidade;politica;Corporativo;
+81;POL-008;Declaração do Escopo do SGSPI;politica;Qualidade;4.3
+82;POL-009;Contexto da Organização e Partes Interessadas;politica;Qualidade;"4.1;4.2"
+83;POL-010;SGSPI - Declaração de Aplicabilidade;politica;Qualidade;
+92;POL-011;Política de Notificação de Violação de Dados;politica;Corporativo;
+95;PRO-001;Metodologia de Avaliação e Tratamento de Riscos;procedimento;Sistemas Internos;6.1
+171;PRO-002;Declaração do Escopo do SGSPI;procedimento;Diretoria;4.3
+172;PRO-003;Contexto da Organização e Partes Interessadas;procedimento;Diretoria;"4.1;4.2"
+173;PRO-004;SGSPI - Declaração de Aplicabilidade;procedimento;Diretoria;
+175;PRO-005;Documentação Engenharia - Tratativas de Reincidentes;procedimento;Engenharia;8.6
+176;PRO-006;Documentação Engenharia - Cumprimento de SLA de Incidentes;procedimento;Engenharia;"8.3;8.6"
+177;PRO-007;Documentação Engenharia - Atualização da Documentação Técnica;procedimento;Engenharia;
+178;PRO-008;Documentação Engenharia -  Certificação Programada;procedimento;Engenharia;
+179;PRO-009;Documentação Engenharia -   Treinamentos Técnicos Concluídos;procedimento;Engenharia;7.2
+187;PRO-010;2.274 Procedimento Gestão de não conformidade;procedimento;SOC;10.1
+189;PRO-011;2.276 Procedimento Matriz Raci;procedimento;SOC;
+211;PRO-012;Informações Documentadas;procedimento;Diretoria;7.5
